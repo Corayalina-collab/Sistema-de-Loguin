@@ -18,7 +18,7 @@ h1 {
 #login-container {
     background: linear-gradient(444deg, #b56ee438, #7d58e433);
     width: 500px;
-    height: 800px;
+    height: 386px;
     display: flex;
     align-items: center;
     flex-direction: column;
@@ -33,4 +33,34 @@ h1 {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
+}
+.block-input label{
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.block-input input{
+    background: linear-gradient(45deg, #ff11a441, #636dff3d);
+    border: none;
+    border-radius: 7px;
+    width: 250px;
+    height: 40px;
+    color: #fff;
+    font-size: 20px;
+}
+.block-input button {
+    background-color: #aa6fe279;
+    margin: 0;
+    margin-top: 20px;
+    width: fit-content;
+    height: 40px;
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 20px;
+}
+.block-input button:hover {
+    background-color: #aa6fe2;
+    transition-duration: 1s;
 }
